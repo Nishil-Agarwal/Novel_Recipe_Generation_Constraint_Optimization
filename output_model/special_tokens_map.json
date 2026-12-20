@@ -1,0 +1,40 @@
+{
+  "additional_special_tokens": [
+    "<RECIPE_START>",
+    "<INPUT_START>",
+    "<NEXT_INPUT>",
+    "<INPUT_END>",
+    "<INGR_START>",
+    "<NEXT_INGR>",
+    "<INGR_END>",
+    "<CUISINE_NAME>",
+    "<TIME_REQUIRED>",
+    "<INSTR_START>",
+    "<NEXT_INSTR>",
+    "<INSTR_END>",
+    "<TITLE_START>",
+    "<TITLE_END>",
+    "<RECIPE_END>"
+  ],
+  "bos_token": {
+    "content": "<RECIPE_START>",
+    "lstrip": false,
+    "normalized": false,
+    "rstrip": false,
+    "single_word": false
+  },
+  "eos_token": {
+    "content": "<RECIPE_END>",
+    "lstrip": false,
+    "normalized": false,
+    "rstrip": false,
+    "single_word": false
+  },
+  "unk_token": {
+    "content": "<|endoftext|>",
+    "lstrip": false,
+    "normalized": false,
+    "rstrip": false,
+    "single_word": false
+  }
+}
