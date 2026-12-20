@@ -1,4 +1,4 @@
-#Novel Recipe Generation - Constraint (Cuisine constraint) Optimization
+# Novel Recipe Generation - Constraint (Cuisine constraint) Optimization
 
 Model is stred in output_model folder. All files inside are necessary for recipe generation.
 
